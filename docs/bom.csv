@@ -1,0 +1,31 @@
+designator,qty,value,package,note_en,note_hu
+C1,1,100 nF,0805,LDO input (5 V),LDO bemenet (5V)
+C2,1,10 µF,0805,"LDO output (VCC, 3.3 V)","LDO kimenet (VCC, 3.3V)"
+C3,1,10 µF,0805,VCC filtering at the ESP,VCC szűrés az ESP-nél
+C4,1,100 nF,0805,VCC decoupling,VCC hidegítés
+C5,1,100 nF,0805,"EN reset delay, with R1","EN reset késleltetés, R1-gyel"
+C6,1,100 nF,0805,Transceiver decoupling (IC2),Transceiver hidegítés (IC2)
+C7,1,100 nF,0805,Transceiver decoupling (IC3). Not needed with one port,Transceiver hidegítés (IC3). Egy port esetén nem kell
+D1,1,SS16,SMA,+5 V to the bus cable (with SB4) for a neighbouring module,+5V a buszkábelre (SB4-gyel) a szomszéd modulnak
+D2,1,SS16,SMA,+5 V to the bus cable (with SB8) for a neighbouring module. Not needed with one port,+5V a buszkábelre (SB8-cal) a szomszéd modulnak. Egy port esetén nem kell
+IC1,1,LD1117S33 (3.3 V),SOT-223,VCC for the ESP32-S3 from 5 V,VCC az ESP32-S3-nak az 5V-ból
+IC2,1,DS485M,SOIC-8,"RS485 transceiver, RS485-1 (P2)","RS485 transceiver, RS485-1 (P2)"
+IC3,1,DS485M,SOIC-8,"RS485 transceiver, RS485-2 (P3). Not needed with one port","RS485 transceiver, RS485-2 (P3). Egy port esetén nem kell"
+J1,1,Pin header 1×2,2.54 mm,RST: short to reset the ESP,RST: rövidzárral reseteli az ESP-t
+J2,1,Pin header 1×10,2.54 mm,"EXT: 1 GND, 2 BOOT (IO0), 3 IO35, 4 IO39, 5 IO40, 6 IO41, 7 IO42, 8 RXD, 9 TXD, 10 VCC","EXT: 1 GND, 2 BOOT (IO0), 3 IO35, 4 IO39, 5 IO40, 6 IO41, 7 IO42, 8 RXD, 9 TXD, 10 VCC"
+LD1,1,LED red (Kingbright KPH-1608SURCK),0603,Status LED (GPIO15),Állapot LED (GPIO15)
+P1,1,Terminal block 2-pin,5.08 mm (KF142R),"VIN input, also goes out on the bus cables","VIN bemenet, a buszkábelekre is kimegy"
+P2,1,RJ45 jack,THT,"RS485-1: A, B, VIN, GND (+5 V via SB4)","RS485-1: A, B, VIN, GND (+5V SB4-en át)"
+P3,1,RJ45 jack,THT,"RS485-2: A, B, VIN, GND (+5 V via SB8). Not needed with one port","RS485-2: A, B, VIN, GND (+5V SB8-on át). Egy port esetén nem kell"
+R1,1,10 kΩ 1%,0805,EN pull-up,EN felhúzó
+R2,1,2 kΩ 1%,0805,LED series resistor,LED soros ellenállás
+R3,1,560 Ω 1%,1206,Bias: A pull-up to +5 V (via SB1),Bias: A felhúzó a +5V-ra (SB1-en át)
+R6,1,560 Ω 1%,1206,Bias: A pull-up to +5 V (via SB5). Not needed with one port,Bias: A felhúzó a +5V-ra (SB5-ön át). Egy port esetén nem kell
+R4,1,560 Ω 1%,1206,Bias: B pull-down to GND (via SB2),Bias: B lehúzó a GND-re (SB2-n át)
+R7,1,560 Ω 1%,1206,Bias: B pull-down to GND (via SB6). Not needed with one port,Bias: B lehúzó a GND-re (SB6-on át). Egy port esetén nem kell
+R5,1,120 Ω 1%,1206,Termination between A and B (via SB3),Lezárás A és B között (SB3-on át)
+R8,1,120 Ω 1%,1206,Termination between A and B (via SB7). Not needed with one port,Lezárás A és B között (SB7-en át). Egy port esetén nem kell
+SB1-SB4,4,Pin header 1×2 + jumper,2.54 mm,"Bias (SB1, SB2), termination (SB3), +5 V to the cable (SB4)","Bias (SB1, SB2), lezárás (SB3), +5V a kábelre (SB4)"
+SB5-SB8,4,Pin header 1×2 + jumper,2.54 mm,"Bias (SB5, SB6), termination (SB7), +5 V to the cable (SB8). Not needed with one port","Bias (SB5, SB6), lezárás (SB7), +5V a kábelre (SB8). Egy port esetén nem kell"
+U1,1,MP1584EN module,Module,5 V supply (47 k ∥ 1 M feedback). Set and check the output voltage before fitting!,5V-os táp (47k ∥ 1M visszacsatolás). A kimeneti feszültséget beültetés előtt be kell állítani és ellenőrizni!
+U2,1,ESP32-S3-WROOM-1-N4,Module,4 MB flash is enough,4 MB flash elég
